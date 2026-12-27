@@ -1,0 +1,19 @@
+{
+  "name": "playwright_e2e_framework",
+  "version": "1.0.0",
+  "description": "Playwright E2E framework for testing web applications",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [
+    "playwright",
+    "Playwright E2E framework",
+    "Playwright MCP"
+  ],
+  "author": "Playwright Automation",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12"
+  }
+}
